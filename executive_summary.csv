@@ -1,0 +1,11 @@
+metric,value
+total_devices,250.0
+intune_coverage_pct,89.6
+bitlocker_enabled_pct,84.0
+defender_enabled_pct,92.4
+edr_active_pct,90.4
+mfa_enabled_pct,92.8
+conditional_access_alignment_pct,85.6
+secure_ai_ready_pct,68.8
+avg_risk_score,40.11
+critical_devices,9.0

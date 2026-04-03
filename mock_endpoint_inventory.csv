@@ -1,0 +1,251 @@
+device_id,owner,department,device_type,os_version,intune_enrolled,bitlocker_enabled,microsoft_defender_enabled,edr_sensor_active,mfa_enabled,conditional_access_aligned,last_patch_age_days,highest_cvss,open_medium_findings,cloud_exposure,secure_ai_ready,open_critical_findings,open_high_findings,risk_score,risk_band
+DEV-0001,user001,Support,Windows Desktop,Windows 11 23H2,1,1,1,1,1,0,3,6.7,3,Low,0,0,2,38.0,Moderate
+DEV-0002,user002,Operations,MacBook,Windows 11 23H2,1,0,1,1,1,1,30,3.7,6,Low,1,0,2,47.6,Moderate
+DEV-0003,user003,Claims,Windows Laptop,Windows 10 22H2,1,0,1,1,1,1,60,5.5,2,Low,0,0,0,48.4,Moderate
+DEV-0004,user004,Support,Server,Windows Server 2022,1,1,1,1,1,1,45,6.7,0,Medium,1,0,0,28.4,Low
+DEV-0005,user005,HR,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,30,1.1,7,High,1,0,2,28.6,Low
+DEV-0006,user006,Claims,Server,Windows 11 23H2,1,1,1,1,1,1,7,6.5,2,Low,1,0,1,21.7,Low
+DEV-0007,user007,Claims,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,7,6.7,7,Medium,0,0,2,32.1,Low
+DEV-0008,user008,Support,Windows Laptop,macOS Sonoma,1,1,1,0,1,1,30,8.5,0,Low,1,0,3,59.0,Moderate
+DEV-0009,user009,IT,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,45,8.2,6,Medium,0,0,4,54.6,Moderate
+DEV-0010,user010,HR,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,14,6.0,0,High,1,0,2,24.7,Low
+DEV-0011,user011,Support,Windows Desktop,Windows 10 22H2,1,1,1,1,1,0,7,8.8,7,Medium,0,0,3,52.3,Moderate
+DEV-0012,user012,HR,Windows Desktop,Windows 10 22H2,1,0,0,1,1,1,3,9.9,7,High,0,3,1,90.2,Critical
+DEV-0013,user013,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,3,5.9,4,Low,0,0,2,25.6,Low
+DEV-0014,user014,Claims,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,30,6.6,5,Medium,1,0,1,33.2,Low
+DEV-0015,user015,Operations,Windows Desktop,Windows 11 23H2,1,0,1,1,1,1,14,2.3,2,Medium,1,0,1,30.7,Low
+DEV-0016,user016,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,45,2.9,3,Low,0,0,1,28.4,Low
+DEV-0017,user017,Security,Windows Laptop,Windows Server 2022,0,1,0,1,1,1,30,4.1,7,High,1,0,2,62.6,High
+DEV-0018,user018,Claims,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,7,4.9,2,Low,1,0,0,14.5,Low
+DEV-0019,user019,IT,MacBook,Windows 11 23H2,1,1,1,1,0,0,14,3.6,4,Medium,1,0,2,51.7,Moderate
+DEV-0020,user020,Operations,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,14,5.7,0,Low,1,0,1,20.1,Low
+DEV-0021,user021,Security,Server,Windows 10 22H2,1,1,1,1,1,1,14,5.0,4,Low,1,0,1,23.5,Low
+DEV-0022,user022,Security,Windows Laptop,Windows 10 22H2,0,1,1,0,1,1,30,7.9,1,Medium,1,0,3,69.0,High
+DEV-0023,user023,IT,MacBook,Windows 10 22H2,1,1,1,1,1,1,30,4.9,1,Medium,0,0,2,29.0,Low
+DEV-0024,user024,Operations,MacBook,Windows 11 23H2,1,1,1,1,1,1,45,1.2,3,Low,1,0,1,25.0,Low
+DEV-0025,user025,Claims,Windows Laptop,Windows 11 23H2,1,0,1,1,1,1,7,6.1,4,Low,0,0,0,34.3,Low
+DEV-0026,user026,Finance,Windows Desktop,Windows 10 22H2,1,1,1,1,1,1,3,5.8,6,Medium,1,0,1,23.8,Low
+DEV-0027,user027,Operations,Windows Desktop,Windows 10 22H2,1,0,1,1,1,1,30,4.1,3,Low,1,0,0,36.8,Moderate
+DEV-0028,user028,IT,Server,Windows 11 23H2,1,1,1,1,1,1,3,6.0,6,Low,1,0,0,20.2,Low
+DEV-0029,user029,Security,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,7,3.6,3,High,1,0,2,21.1,Low
+DEV-0030,user030,Claims,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,3,6.5,1,Medium,0,0,1,19.2,Low
+DEV-0031,user031,Operations,MacBook,Windows 11 23H2,1,0,1,1,1,1,30,10.0,3,Low,1,3,2,80.6,Critical
+DEV-0032,user032,Finance,MacBook,Windows Server 2022,1,1,1,1,1,1,3,2.2,1,Medium,1,0,1,10.6,Low
+DEV-0033,user033,Finance,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,30,4.8,7,Medium,1,0,2,36.0,Moderate
+DEV-0034,user034,HR,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,60,4.4,0,High,1,0,1,32.8,Low
+DEV-0035,user035,HR,Server,Windows 11 23H2,0,1,1,1,1,1,3,4.9,6,Low,1,0,2,36.0,Moderate
+DEV-0036,user036,Support,Windows Laptop,macOS Sonoma,0,1,1,1,1,0,3,7.8,4,Low,1,0,1,47.4,Moderate
+DEV-0037,user037,IT,Windows Desktop,Windows 10 22H2,1,1,1,1,1,1,7,6.9,7,Low,1,0,1,28.5,Low
+DEV-0038,user038,Operations,MacBook,macOS Sonoma,0,1,1,0,1,1,45,7.5,7,Low,0,0,3,80.4,Critical
+DEV-0039,user039,Operations,Windows Desktop,Windows Server 2022,1,1,1,1,1,1,7,5.9,3,Medium,1,0,0,17.7,Low
+DEV-0040,user040,Support,MacBook,Windows 10 22H2,0,1,1,1,0,1,7,3.2,1,Low,1,0,2,42.9,Moderate
+DEV-0041,user041,Security,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,3,3.6,2,Medium,1,0,1,14.6,Low
+DEV-0042,user042,Security,Windows Desktop,Windows Server 2022,1,1,1,1,0,1,30,7.3,6,Low,0,0,1,50.8,Moderate
+DEV-0043,user043,Support,Windows Desktop,macOS Sonoma,1,0,1,1,1,1,14,6.1,7,Low,1,0,2,48.3,Moderate
+DEV-0044,user044,Security,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,30,8.3,3,Medium,1,0,5,50.2,Moderate
+DEV-0045,user045,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,45,6.4,5,Low,1,0,2,41.8,Moderate
+DEV-0046,user046,Operations,Server,Windows 11 23H2,1,1,1,1,1,1,7,3.4,0,Low,0,0,2,17.1,Low
+DEV-0047,user047,Support,Windows Desktop,Windows Server 2022,1,1,0,0,1,1,30,4.8,0,Medium,1,0,2,65.6,High
+DEV-0048,user048,Operations,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,3,6.9,2,Low,0,0,1,21.2,Low
+DEV-0049,user049,Finance,Server,Windows 10 22H2,0,1,1,1,1,1,45,7.2,1,Medium,1,0,1,44.6,Moderate
+DEV-0050,user050,HR,Server,Windows 11 23H2,1,1,1,1,1,1,30,7.5,3,Medium,1,0,1,32.6,Low
+DEV-0051,user051,Claims,Windows Desktop,Windows 10 22H2,1,1,1,1,0,1,45,3.7,6,Low,0,0,2,52.6,Moderate
+DEV-0052,user052,HR,Server,Windows Server 2022,1,1,1,1,1,0,3,3.4,1,Medium,1,0,1,25.0,Low
+DEV-0053,user053,Support,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,3,5.4,0,Low,0,0,2,19.8,Low
+DEV-0054,user054,Claims,Windows Laptop,Windows 11 23H2,1,1,1,0,1,1,7,8.7,1,Low,0,0,3,52.9,Moderate
+DEV-0055,user055,Finance,MacBook,Windows Server 2022,1,1,0,1,1,1,7,4.4,0,Low,0,0,1,33.1,Low
+DEV-0056,user056,Support,MacBook,Windows 10 22H2,1,1,1,1,1,1,7,6.7,1,Low,1,0,1,20.9,Low
+DEV-0057,user057,IT,Server,Windows 11 23H2,1,1,1,0,1,1,7,6.7,2,High,0,0,1,42.1,Moderate
+DEV-0058,user058,Operations,Windows Laptop,macOS Sonoma,0,1,1,1,1,1,3,7.3,4,Low,1,0,2,38.4,Moderate
+DEV-0059,user059,Finance,Server,Windows 10 22H2,1,1,1,1,1,1,14,9.1,2,Low,0,3,1,53.3,Moderate
+DEV-0060,user060,Operations,Server,Windows 11 23H2,1,1,1,1,1,1,30,8.9,2,Low,1,0,3,42.2,Moderate
+DEV-0061,user061,Security,Server,macOS Sonoma,1,1,1,1,1,1,14,4.6,4,Medium,0,0,2,26.7,Low
+DEV-0062,user062,IT,MacBook,Windows 11 23H2,1,1,1,1,0,1,3,1.6,4,Low,1,0,2,32.0,Low
+DEV-0063,user063,IT,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,14,4.4,7,Low,1,0,0,21.9,Low
+DEV-0064,user064,Finance,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,3,6.0,7,Medium,1,0,2,29.4,Low
+DEV-0065,user065,IT,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,60,5.1,3,Low,0,0,1,37.8,Moderate
+DEV-0066,user066,Claims,Server,Windows 11 23H2,1,1,1,0,1,1,3,9.7,6,Low,1,4,2,87.6,Critical
+DEV-0067,user067,IT,Server,Windows 10 22H2,1,1,1,1,1,1,30,5.8,6,Low,1,0,0,28.8,Low
+DEV-0068,user068,Operations,Windows Laptop,macOS Sonoma,1,0,1,0,1,1,60,7.1,3,Low,0,0,5,92.8,Critical
+DEV-0069,user069,Operations,Windows Laptop,macOS Sonoma,1,1,0,1,1,1,45,6.2,2,High,1,0,2,55.8,Moderate
+DEV-0070,user070,Support,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,30,5.1,2,Low,1,0,0,22.6,Low
+DEV-0071,user071,Operations,Windows Laptop,macOS Sonoma,1,1,1,1,1,0,45,2.0,0,Low,1,0,0,31.0,Low
+DEV-0072,user072,Support,Server,Windows 10 22H2,1,1,1,1,1,1,60,5.6,0,Low,1,0,1,35.2,Moderate
+DEV-0073,user073,Operations,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,30,10.0,6,Medium,1,2,2,61.2,High
+DEV-0074,user074,Claims,Windows Laptop,Windows 11 23H2,1,1,1,1,1,0,14,3.3,3,Medium,1,0,1,30.9,Low
+DEV-0075,user075,Support,Windows Laptop,Windows 10 22H2,1,0,1,1,1,1,30,2.2,5,Low,1,0,2,43.4,Moderate
+DEV-0076,user076,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,9.7,7,Medium,1,4,2,72.5,High
+DEV-0077,user077,Security,Windows Laptop,Windows 10 22H2,1,1,1,0,1,0,30,7.3,5,Medium,1,0,4,78.6,High
+DEV-0078,user078,Finance,MacBook,Windows 11 23H2,0,0,1,1,1,1,14,6.2,3,High,1,0,2,53.7,Moderate
+DEV-0079,user079,Operations,MacBook,macOS Sonoma,0,1,1,1,1,1,7,8.5,0,Medium,1,0,5,49.3,Moderate
+DEV-0080,user080,IT,Windows Laptop,Windows Server 2022,1,0,0,1,1,1,3,4.1,6,Low,0,0,2,57.4,Moderate
+DEV-0081,user081,Operations,Windows Desktop,Windows 10 22H2,1,1,1,1,1,1,3,5.6,6,Low,1,0,0,19.4,Low
+DEV-0082,user082,IT,Windows Desktop,Windows 11 23H2,0,1,1,1,1,1,7,7.7,0,Low,1,0,2,35.7,Moderate
+DEV-0083,user083,Security,Windows Desktop,Windows 11 23H2,1,1,1,1,1,0,3,10.0,5,Low,0,2,0,55.0,Moderate
+DEV-0084,user084,Security,Windows Laptop,Windows Server 2022,1,1,1,0,1,1,14,3.5,1,High,0,0,1,36.9,Moderate
+DEV-0085,user085,Security,Windows Desktop,Windows Server 2022,1,1,0,1,1,1,7,8.4,1,Low,0,0,2,46.3,Moderate
+DEV-0086,user086,IT,Server,Windows 11 23H2,1,1,1,0,1,0,45,6.6,0,Low,0,0,2,68.2,High
+DEV-0087,user087,Operations,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,3,6.1,1,Medium,0,0,1,18.4,Low
+DEV-0088,user088,Security,Server,Windows 11 23H2,1,0,1,1,1,1,7,5.8,4,Low,1,0,0,33.7,Low
+DEV-0089,user089,Claims,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,30,3.0,3,Low,0,0,0,19.6,Low
+DEV-0090,user090,Support,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,7.7,3,Low,1,0,3,35.7,Moderate
+DEV-0091,user091,IT,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,3,4.2,0,Low,0,0,1,13.4,Low
+DEV-0092,user092,IT,Windows Desktop,Windows Server 2022,1,1,1,1,1,0,45,3.6,2,Medium,1,0,0,36.6,Moderate
+DEV-0093,user093,Operations,Server,Windows 10 22H2,0,1,1,1,1,1,45,7.6,7,Low,1,0,1,52.6,Moderate
+DEV-0094,user094,IT,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,7,7.4,5,Low,1,0,1,27.1,Low
+DEV-0095,user095,IT,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,7,6.0,0,Low,0,0,0,14.3,Low
+DEV-0096,user096,Security,Windows Desktop,Windows Server 2022,1,1,1,1,1,0,60,8.0,1,Low,1,0,1,53.2,Moderate
+DEV-0097,user097,Operations,MacBook,Windows Server 2022,1,1,1,1,1,0,30,8.7,5,Medium,0,0,2,53.4,Moderate
+DEV-0098,user098,Security,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,8.4,2,Low,0,0,5,43.9,Moderate
+DEV-0099,user099,Support,Server,Windows 11 23H2,0,1,1,1,1,1,45,4.7,1,Low,1,0,1,39.6,Moderate
+DEV-0100,user100,Support,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,7,7.8,6,High,0,0,1,29.1,Low
+DEV-0101,user101,Security,Windows Laptop,Windows 11 23H2,1,0,1,1,1,1,14,6.2,7,Medium,0,0,1,44.5,Moderate
+DEV-0102,user102,Support,Server,Windows 11 23H2,1,1,1,1,0,1,7,9.3,4,Low,1,4,2,80.7,Critical
+DEV-0103,user103,Operations,MacBook,Windows 10 22H2,1,1,1,1,1,1,30,5.6,1,Medium,1,0,1,26.4,Low
+DEV-0104,user104,Finance,Server,Windows 11 23H2,1,1,1,1,1,0,14,5.1,4,Medium,1,0,0,31.7,Low
+DEV-0105,user105,Security,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,30,4.6,5,Medium,1,0,0,25.2,Low
+DEV-0106,user106,Claims,Windows Desktop,Windows 11 23H2,1,0,1,1,1,1,7,6.2,4,Low,1,0,0,34.5,Low
+DEV-0107,user107,Claims,Windows Desktop,Windows 11 23H2,1,1,0,1,1,1,7,6.7,5,High,0,0,1,43.7,Moderate
+DEV-0108,user108,IT,Server,Windows 11 23H2,1,1,0,1,1,1,14,6.8,5,Low,1,0,0,42.3,Moderate
+DEV-0109,user109,Support,Windows Laptop,Windows 10 22H2,1,1,1,0,1,1,30,6.5,5,Low,0,0,1,53.0,Moderate
+DEV-0110,user110,Claims,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,7.1,5,Low,1,0,1,28.9,Low
+DEV-0111,user111,IT,Windows Laptop,Windows 11 23H2,1,0,1,0,1,1,3,5.4,5,Low,1,0,2,60.8,High
+DEV-0112,user112,Finance,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,45,4.1,1,Medium,0,0,2,32.4,Low
+DEV-0113,user113,Operations,Windows Laptop,Windows 10 22H2,1,1,1,1,1,0,3,3.9,5,Low,0,0,2,34.8,Low
+DEV-0114,user114,Operations,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,60,7.8,1,Low,1,0,5,56.8,Moderate
+DEV-0115,user115,Operations,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,3,6.7,5,Medium,1,0,1,24.4,Low
+DEV-0116,user116,Claims,MacBook,Windows 11 23H2,1,1,1,1,1,0,30,2.1,4,Low,1,0,0,31.0,Low
+DEV-0117,user117,Finance,Server,Windows Server 2022,1,0,1,1,1,1,3,8.0,6,Low,1,0,1,43.2,Moderate
+DEV-0118,user118,Claims,Windows Laptop,Windows 11 23H2,1,0,1,1,1,1,45,9.6,5,Low,1,4,1,91.2,Critical
+DEV-0119,user119,Support,Windows Laptop,Windows 10 22H2,0,1,1,1,1,0,14,4.4,2,Low,1,0,2,45.9,Moderate
+DEV-0120,user120,Claims,Windows Desktop,Windows Server 2022,1,1,1,1,1,1,3,6.5,5,Low,1,0,2,28.0,Low
+DEV-0121,user121,Finance,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,7,4.9,5,Medium,0,0,1,22.1,Low
+DEV-0122,user122,Finance,Windows Laptop,Windows Server 2022,1,1,0,1,1,1,3,7.1,4,Low,1,0,1,42.0,Moderate
+DEV-0123,user123,Support,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,3,3.5,7,Low,1,0,0,16.4,Low
+DEV-0124,user124,Finance,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,60,5.7,3,Medium,1,0,0,35.0,Low
+DEV-0125,user125,Finance,MacBook,Windows 11 23H2,1,0,1,0,1,1,14,7.8,4,Medium,0,0,4,76.1,High
+DEV-0126,user126,Operations,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,30,8.3,2,Low,0,0,3,41.0,Moderate
+DEV-0127,user127,Support,MacBook,Windows 10 22H2,1,1,0,0,1,1,30,6.7,3,Low,1,0,0,65.0,High
+DEV-0128,user128,HR,Windows Desktop,Windows Server 2022,1,1,1,1,1,1,30,5.1,0,Low,0,0,0,20.2,Low
+DEV-0129,user129,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,3,2.6,0,Low,1,0,1,10.2,Low
+DEV-0130,user130,Finance,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,7,4.3,7,Low,1,0,0,19.3,Low
+DEV-0131,user131,HR,Windows Laptop,Windows 11 23H2,1,1,0,1,0,0,30,4.9,2,Low,1,0,0,67.2,High
+DEV-0132,user132,HR,Windows Desktop,macOS Sonoma,1,1,1,1,1,1,60,4.4,4,High,1,0,2,41.6,Moderate
+DEV-0133,user133,Finance,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,7,5.9,1,Low,0,0,0,15.3,Low
+DEV-0134,user134,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,7,5.1,2,Medium,0,0,2,22.9,Low
+DEV-0135,user135,Claims,Windows Desktop,Windows 11 23H2,1,1,1,1,0,1,14,6.1,6,Low,1,0,0,39.1,Moderate
+DEV-0136,user136,IT,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,60,8.2,3,Medium,1,0,4,56.0,Moderate
+DEV-0137,user137,Support,Windows Laptop,Windows 11 23H2,1,1,1,0,1,0,7,5.0,3,Medium,1,0,0,47.9,Moderate
+DEV-0138,user138,IT,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,3.0,5,Medium,1,0,0,16.7,Low
+DEV-0139,user139,Finance,Windows Laptop,Windows 10 22H2,1,1,1,1,0,1,45,4.4,0,Low,1,0,0,38.8,Moderate
+DEV-0140,user140,Operations,Server,Windows 10 22H2,1,1,1,1,1,1,3,7.0,7,Medium,1,0,1,27.4,Low
+DEV-0141,user141,Support,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,3,7.2,3,Low,1,0,5,39.0,Moderate
+DEV-0142,user142,Finance,Windows Desktop,Windows Server 2022,1,1,1,1,1,1,14,6.6,2,Medium,1,0,0,20.3,Low
+DEV-0143,user143,Operations,Windows Laptop,Windows 10 22H2,1,1,0,0,1,0,45,8.4,3,Low,1,0,4,100.0,Critical
+DEV-0144,user144,IT,Windows Desktop,macOS Sonoma,0,0,1,1,1,0,7,5.4,7,Low,1,0,1,62.5,High
+DEV-0145,user145,Finance,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,14,9.9,7,Low,0,2,2,56.9,Moderate
+DEV-0146,user146,Support,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,7.4,7,Low,1,0,4,43.9,Moderate
+DEV-0147,user147,Support,Server,Windows 11 23H2,1,1,1,1,1,1,14,0.8,2,Low,0,0,1,12.7,Low
+DEV-0148,user148,Security,MacBook,Windows 11 23H2,1,1,1,1,1,1,30,9.4,1,Low,1,3,0,54.0,Moderate
+DEV-0149,user149,Claims,Server,Windows 11 23H2,1,1,1,1,1,1,14,4.3,5,High,0,0,2,27.3,Low
+DEV-0150,user150,HR,Windows Laptop,Windows 11 23H2,0,1,1,1,1,1,14,3.7,0,Medium,0,0,2,30.1,Low
+DEV-0151,user151,Operations,Windows Laptop,Windows 11 23H2,1,1,0,1,0,1,14,6.8,3,High,1,0,0,54.9,Moderate
+DEV-0152,user152,Security,Windows Laptop,Windows Server 2022,1,1,1,1,1,0,14,2.3,2,Low,1,0,0,23.7,Low
+DEV-0153,user153,HR,Windows Desktop,macOS Sonoma,1,1,1,0,1,1,14,4.4,4,Medium,0,0,1,42.3,Moderate
+DEV-0154,user154,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,45,8.9,0,Medium,1,0,3,44.8,Moderate
+DEV-0155,user155,Finance,MacBook,Windows 11 23H2,1,0,1,1,1,1,3,6.9,1,Medium,1,0,1,35.0,Low
+DEV-0156,user156,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,45,7.4,2,Medium,1,0,4,48.2,Moderate
+DEV-0157,user157,Claims,Server,Windows 10 22H2,0,1,0,1,1,1,45,4.5,6,Low,1,0,2,67.2,High
+DEV-0158,user158,Support,Windows Laptop,Windows 10 22H2,1,0,1,1,1,1,7,2.7,6,Medium,1,0,2,37.9,Moderate
+DEV-0159,user159,Security,MacBook,macOS Sonoma,1,1,1,1,1,1,14,7.2,5,Low,0,0,5,45.1,Moderate
+DEV-0160,user160,HR,Windows Laptop,Windows 11 23H2,1,1,1,1,1,0,14,7.7,5,Low,1,0,5,58.1,Moderate
+DEV-0161,user161,Finance,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,7,7.6,1,Low,1,0,4,34.7,Low
+DEV-0162,user162,Claims,Windows Desktop,Windows Server 2022,1,0,1,1,1,1,7,6.2,1,High,0,0,1,34.9,Low
+DEV-0163,user163,IT,Windows Laptop,Windows 11 23H2,1,1,1,1,0,1,3,3.9,5,Medium,1,0,2,37.8,Moderate
+DEV-0164,user164,Support,Windows Laptop,macOS Sonoma,1,1,0,1,0,1,7,10.0,3,High,0,3,2,90.9,Critical
+DEV-0165,user165,Support,Server,Windows 10 22H2,1,1,0,1,0,1,30,6.8,3,Medium,1,0,0,60.2,High
+DEV-0166,user166,Security,MacBook,Windows 10 22H2,1,1,1,1,1,0,7,5.5,2,Low,1,0,0,27.7,Low
+DEV-0167,user167,Support,Windows Laptop,Windows 11 23H2,0,1,1,1,1,1,30,5.5,4,Low,0,0,2,43.8,Moderate
+DEV-0168,user168,HR,Windows Laptop,macOS Sonoma,1,1,1,0,1,1,14,6.1,2,Low,1,0,1,43.3,Moderate
+DEV-0169,user169,Finance,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,45,7.9,4,Low,0,0,5,55.6,Moderate
+DEV-0170,user170,Support,MacBook,macOS Sonoma,1,1,1,1,1,1,14,6.2,1,Low,0,0,2,26.3,Low
+DEV-0171,user171,Support,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,3,7.5,0,Low,0,0,2,24.0,Low
+DEV-0172,user172,IT,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,30,6.1,2,Low,1,0,0,24.6,Low
+DEV-0173,user173,IT,Windows Laptop,Windows Server 2022,1,1,1,1,1,0,3,5.6,2,High,0,0,0,26.6,Low
+DEV-0174,user174,Operations,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,14,7.1,4,Low,1,0,4,39.7,Moderate
+DEV-0175,user175,Claims,Windows Desktop,Windows 10 22H2,1,1,1,1,1,1,45,7.0,7,Medium,1,0,5,57.4,Moderate
+DEV-0176,user176,HR,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,3,5.5,1,Medium,0,0,1,17.2,Low
+DEV-0177,user177,Support,Server,Windows 11 23H2,1,1,1,1,1,0,7,4.3,1,Low,1,0,1,28.1,Low
+DEV-0178,user178,Support,Windows Laptop,macOS Sonoma,1,1,1,1,0,1,30,6.5,6,Low,1,0,0,45.2,Moderate
+DEV-0179,user179,Finance,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,45,6.0,7,Low,0,0,2,43.4,Moderate
+DEV-0180,user180,Operations,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,30,4.7,4,Low,0,0,0,24.2,Low
+DEV-0181,user181,Claims,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,7,4.1,1,Medium,1,0,1,15.7,Low
+DEV-0182,user182,Operations,Server,Windows 11 23H2,1,1,1,1,1,1,30,6.6,7,Low,0,0,1,35.6,Moderate
+DEV-0183,user183,Security,Windows Desktop,Windows 10 22H2,1,0,1,1,1,1,7,6.9,5,Low,1,0,2,45.1,Moderate
+DEV-0184,user184,Claims,Windows Desktop,Windows 10 22H2,1,1,1,1,0,1,30,5.1,7,Low,0,0,0,43.6,Moderate
+DEV-0185,user185,Support,Windows Desktop,macOS Sonoma,0,1,1,1,1,1,60,4.6,3,High,1,0,1,46.8,Moderate
+DEV-0186,user186,Support,Windows Laptop,Windows 10 22H2,1,1,1,1,1,0,30,4.1,6,Medium,1,0,2,45.4,Moderate
+DEV-0187,user187,Claims,MacBook,macOS Sonoma,1,1,1,1,1,1,45,6.6,5,Medium,1,0,0,34.2,Low
+DEV-0188,user188,Support,Windows Laptop,macOS Sonoma,0,0,1,1,1,1,3,4.2,0,Low,1,0,0,34.4,Low
+DEV-0189,user189,HR,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,30,10.0,2,Medium,1,4,1,68.4,High
+DEV-0190,user190,Claims,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,45,5.0,6,Medium,0,0,1,36.2,Moderate
+DEV-0191,user191,Operations,Windows Laptop,Windows 10 22H2,0,1,1,1,1,1,3,0.9,0,Medium,1,0,0,12.8,Low
+DEV-0192,user192,Claims,Windows Laptop,Windows 11 23H2,1,0,1,1,1,1,45,5.7,2,High,1,0,0,43.8,Moderate
+DEV-0193,user193,Support,Windows Laptop,Windows 11 23H2,1,0,1,1,1,1,7,5.7,3,Low,1,0,1,36.3,Moderate
+DEV-0194,user194,HR,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,30,8.0,7,High,1,0,5,54.4,Moderate
+DEV-0195,user195,HR,Windows Laptop,Windows 11 23H2,1,0,1,1,1,1,30,6.4,1,High,1,0,1,43.0,Moderate
+DEV-0196,user196,Security,Server,Windows 10 22H2,1,0,1,1,1,1,30,4.1,5,Low,1,0,0,39.2,Moderate
+DEV-0197,user197,Operations,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,3,5.2,4,Low,1,0,1,20.2,Low
+DEV-0198,user198,IT,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,14,6.5,5,High,1,0,2,31.7,Low
+DEV-0199,user199,IT,MacBook,Windows 11 23H2,1,1,1,1,1,1,14,1.5,3,Low,1,0,1,15.3,Low
+DEV-0200,user200,Claims,MacBook,Windows 10 22H2,1,1,1,1,1,1,45,8.5,0,Low,1,0,5,52.0,Moderate
+DEV-0201,user201,Security,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,4.1,4,High,1,0,2,25.7,Low
+DEV-0202,user202,Finance,Windows Laptop,Windows 10 22H2,0,1,0,1,1,1,7,8.6,1,Medium,0,0,5,68.7,High
+DEV-0203,user203,Claims,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,30,6.6,3,Low,0,0,2,34.8,Low
+DEV-0204,user204,Security,Windows Laptop,Windows Server 2022,1,1,1,1,1,1,14,7.1,4,Medium,1,0,5,43.7,Moderate
+DEV-0205,user205,Operations,Server,Windows 10 22H2,1,1,1,0,1,1,30,8.1,3,Low,0,0,5,69.8,High
+DEV-0206,user206,Operations,Server,Windows Server 2022,1,1,1,1,1,1,30,6.9,7,Low,1,0,2,40.2,Moderate
+DEV-0207,user207,Operations,Windows Laptop,Windows 10 22H2,1,0,1,1,1,1,45,7.1,3,Low,1,0,3,59.8,Moderate
+DEV-0208,user208,Operations,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,14,5.5,1,Medium,0,0,0,16.9,Low
+DEV-0209,user209,Operations,Server,macOS Sonoma,1,1,1,1,0,1,14,6.5,6,Low,1,0,2,47.9,Moderate
+DEV-0210,user210,Security,Windows Desktop,Windows 11 23H2,1,1,1,1,1,0,3,4.6,2,Medium,0,0,0,24.6,Low
+DEV-0211,user211,Security,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,3,5.1,4,Medium,1,0,2,24.0,Low
+DEV-0212,user212,HR,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,3,9.7,7,Low,1,1,1,40.8,Moderate
+DEV-0213,user213,IT,Windows Desktop,Windows 10 22H2,1,1,1,1,1,1,3,4.2,1,Medium,1,0,0,10.6,Low
+DEV-0214,user214,Support,Server,Windows 10 22H2,1,1,1,1,1,1,30,6.1,3,Low,0,0,1,29.8,Low
+DEV-0215,user215,Operations,Server,Windows 11 23H2,1,1,1,1,1,1,30,6.0,7,Medium,1,0,1,34.4,Low
+DEV-0216,user216,Finance,Server,Windows Server 2022,1,1,1,1,1,1,14,5.2,1,Low,1,0,0,16.3,Low
+DEV-0217,user217,Support,Windows Desktop,Windows 11 23H2,1,1,1,1,0,0,45,6.8,6,High,1,0,2,70.8,High
+DEV-0218,user218,Security,MacBook,Windows 11 23H2,1,0,0,1,1,1,60,7.0,7,Low,1,0,1,79.4,High
+DEV-0219,user219,Finance,Windows Desktop,Windows 11 23H2,1,0,1,1,1,1,45,3.9,7,Low,1,0,1,50.2,Moderate
+DEV-0220,user220,Finance,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,30,6.0,2,Medium,1,0,1,28.4,Low
+DEV-0221,user221,Finance,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,14,3.6,5,Low,0,0,2,25.9,Low
+DEV-0222,user222,HR,MacBook,Windows 10 22H2,1,1,1,1,1,1,14,7.4,4,Low,1,0,3,36.3,Moderate
+DEV-0223,user223,Security,MacBook,Windows 10 22H2,1,1,1,1,1,1,3,6.2,2,Medium,0,0,1,19.8,Low
+DEV-0224,user224,Finance,Windows Desktop,Windows 11 23H2,1,0,1,1,1,1,7,6.0,0,Medium,0,0,1,33.3,Low
+DEV-0225,user225,Operations,MacBook,Windows 11 23H2,1,0,1,1,1,1,45,7.1,4,Medium,1,0,4,65.0,High
+DEV-0226,user226,Claims,Windows Desktop,Windows 11 23H2,1,1,1,1,1,1,30,5.2,2,Low,1,0,2,30.8,Low
+DEV-0227,user227,Finance,Windows Laptop,Windows Server 2022,1,1,1,1,1,0,7,7.6,3,Medium,1,0,5,53.1,Moderate
+DEV-0228,user228,HR,Windows Laptop,Windows 11 23H2,1,1,1,0,1,0,14,3.9,4,Low,1,0,1,53.3,Moderate
+DEV-0229,user229,Support,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,30,8.6,4,Medium,1,0,1,36.0,Moderate
+DEV-0230,user230,Security,Windows Laptop,Windows Server 2022,1,1,1,1,0,1,3,4.7,1,Medium,1,0,0,26.6,Low
+DEV-0231,user231,HR,Windows Laptop,Windows 10 22H2,0,1,1,1,1,1,7,2.4,3,Low,1,0,1,24.7,Low
+DEV-0232,user232,Finance,Windows Desktop,Windows Server 2022,1,1,1,1,1,0,45,5.1,0,Low,1,0,1,41.2,Moderate
+DEV-0233,user233,Security,Windows Laptop,Windows 11 23H2,1,1,1,0,1,1,14,4.9,5,Low,1,0,0,40.5,Moderate
+DEV-0234,user234,Claims,Windows Desktop,macOS Sonoma,0,0,1,1,1,1,3,5.1,7,Low,1,0,2,52.6,Moderate
+DEV-0235,user235,Finance,Windows Laptop,Windows 10 22H2,1,1,1,1,1,1,14,6.3,6,Low,1,0,2,32.5,Low
+DEV-0236,user236,HR,Windows Desktop,macOS Sonoma,1,1,1,1,1,1,45,8.0,2,Low,0,0,3,45.4,Moderate
+DEV-0237,user237,IT,Windows Laptop,Windows 11 23H2,1,1,1,1,1,0,14,5.4,1,Medium,1,0,2,36.7,Moderate
+DEV-0238,user238,Operations,Windows Laptop,Windows 11 23H2,1,1,1,1,1,0,7,4.4,2,Low,1,0,2,33.5,Low
+DEV-0239,user239,Support,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,7,3.5,0,High,1,0,2,17.3,Low
+DEV-0240,user240,HR,Windows Desktop,Windows 10 22H2,1,1,1,1,1,1,14,4.9,7,Low,1,0,2,30.9,Low
+DEV-0241,user241,Security,Windows Laptop,macOS Sonoma,1,1,1,1,1,1,14,2.0,0,Medium,1,0,2,16.7,Low
+DEV-0242,user242,Finance,Server,macOS Sonoma,1,0,1,0,1,1,30,4.3,4,Medium,1,0,0,58.4,Moderate
+DEV-0243,user243,Operations,Windows Laptop,Windows 11 23H2,1,1,1,1,1,1,3,8.3,6,Low,1,0,5,44.8,Moderate
+DEV-0244,user244,Finance,Windows Laptop,Windows Server 2022,1,0,1,1,1,1,45,4.2,0,Low,1,0,2,46.4,Moderate
+DEV-0245,user245,Security,Server,Windows 11 23H2,0,0,1,1,1,1,3,7.1,2,Medium,1,0,5,62.6,High
+DEV-0246,user246,Finance,Windows Desktop,Windows 11 23H2,1,1,1,0,1,1,7,3.3,3,Low,1,0,1,36.5,Moderate
+DEV-0247,user247,IT,Windows Laptop,Windows 11 23H2,1,0,1,1,1,0,3,9.3,3,High,1,2,0,66.2,High
+DEV-0248,user248,Operations,Windows Desktop,macOS Sonoma,1,1,1,1,1,1,7,9.5,4,Low,0,2,0,42.1,Moderate
+DEV-0249,user249,Operations,Windows Desktop,Windows 11 23H2,0,0,1,1,1,1,14,7.0,5,High,0,0,1,53.7,Moderate
+DEV-0250,user250,Security,MacBook,Windows 10 22H2,1,1,1,1,1,0,14,9.8,2,Low,1,3,2,70.7,High

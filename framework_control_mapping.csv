@@ -1,0 +1,9 @@
+control_area,technical_signal,nistsf_function,iso_27001_reference,current_coverage_pct,recommendation
+Endpoint device inventory,intune_enrolled,Identify / Protect,A.5 Asset management / A.8 technological controls,89.6,Enroll unmanaged devices and enforce standard onboarding.
+Disk encryption,bitlocker_enabled,Protect,A.8.24 use of cryptography,84.0,Enforce BitLocker for all Windows endpoints.
+Endpoint protection,microsoft_defender_enabled,Protect / Detect,A.8.7 protection against malware,92.4,Require Defender on all devices.
+EDR telemetry coverage,edr_sensor_active,Detect,A.8.16 monitoring activities,90.4,Investigate inactive sensors.
+Identity assurance,mfa_enabled,Protect,A.5.17 authentication information,92.8,Expand MFA coverage and track exceptions.
+Conditional access alignment,conditional_access_aligned,Protect,A.5 access control,85.6,Align policy access with device compliance and risk.
+Patch and vulnerability hygiene,last_patch_age_days / highest_cvss,Protect / Detect / Respond,A.8.8 management of technical vulnerabilities,81.2,Set SLA-based remediation targets by severity.
+Secure AI readiness,secure_ai_ready,Govern / Protect,A.5 governance / acceptable use / supplier controls,68.8,Require compliant endpoints before access to AI tools.
