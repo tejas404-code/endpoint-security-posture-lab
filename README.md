@@ -1,6 +1,6 @@
 # Endpoint Security Posture Lab
 
-A GitHub-ready cybersecurity portfolio project that simulates how a security intern would review endpoint posture, identify gaps, and produce risk reporting for leadership.
+cybersecurity portfolio project that simulates how a security intern would review endpoint posture, identify gaps, and produce risk reporting for leadership.
 
 ## Why this project matters
 
